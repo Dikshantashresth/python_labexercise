@@ -1,0 +1,2 @@
+Dikshanta,AI,90
+John,AI,85
